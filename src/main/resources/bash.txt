@@ -1,0 +1,3 @@
+rabbitmqadmin -u admin -p admin declare queue name=input-queue durable=true
+rabbitmqadmin -u admin -p admin declare queue name=output-queue durable=true
+rabbitmqadmin -u admin -p admin declare queue name=dlq-queue durable=true
